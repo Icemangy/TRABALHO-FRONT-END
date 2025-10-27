@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sabores em Dobro • Receitas simples e deliciosas</title>
+  <meta name="description" content="Receitas doces e salgadas, dicas para iniciantes, galeria com lightbox e muito mais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <img class="brand__logo" src="https://img.icons8.com/fluency/96/fork.png" alt="" width="36" height="36" />
+        <div class="brand__text">
+          <h1>Sabores em Dobro</h1>
+          <p>Receitas simples e deliciosas</p>
+        </div>
+      </a>
+
+   
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="site-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#receitas">Receitas</a></li>
+          <li><a href="#dicas">Dicas</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Alternar tema">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21.64 13A9 9 0 1111 2.36 7 7 0 0021.64 13z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+   
+    <section id="inicio" class="hero" aria-label="Destaques">
+      <div class="carousel" data-autoplay="true" data-interval="4500">
+        <div class="carousel__track">
+          <figure class="carousel__slide is-active">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80" alt="Mesa com pratos variados" />
+            <figcaption>Receitas para todos os momentos</figcaption>
+          </figure>
+          <figure class="carousel__slide">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1600&q=80" alt="Panquecas com frutas" />
+            <figcaption>Doces, salgadas, rápidas e práticas</figcaption>
+          </figure>
+          <figure class="carousel__slide">
+            <img src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2a389?auto=format&fit=crop&w=1600&q=80" alt="Ingredientes frescos na bancada" />
+            <figcaption>Dicas para iniciantes na cozinha</figcaption>
+          </figure>
+        </div>
+
+        <button class="carousel__btn prev" aria-label="Slide anterior">‹</button>
+        <button class="carousel__btn next" aria-label="Próximo slide">›</button>
+
+        <div class="carousel__dots" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-intro container">
+        <h2>Bem-vindo ao <strong>Sabores em Dobro</strong>!</h2>
+        <p>Descubra receitas doces e salgadas, <em>práticas e cheias de sabor</em>, com dicas para quem está começando.</p>
+        <a class="btn btn--primary" href="#receitas">Ver receitas em destaque</a>
+      </div>
+    </section>
+
+   
+    <section id="receitas" class="section container">
+      <header class="section__header">
+        <h2>Receitas em destaque</h2>
+        <p class="section__sub">Filtre por categoria para encontrar sua próxima receita favorita.</p>
+        <div class="filters" role="tablist" aria-label="Filtros de receitas">
+          <button class="chip is-active" data-filter="todas" role="tab" aria-selected="true">Todas</button>
+          <button class="chip" data-filter="doces" role="tab">Doces</button>
+          <button class="chip" data-filter="salgadas" role="tab">Salgadas</button>
+          <button class="chip" data-filter="rapidas" role="tab">Rápidas</button>
+          <button class="chip" data-filter="cafe" role="tab">Café da manhã</button>
+          <button class="chip" data-filter="almoco" role="tab">Almoço</button>
+          <button class="chip" data-filter="sobremesa" role="tab">Sobremesa</button>
+        </div>
+      </header>
+
+      <div class="card-grid" id="listaReceitas">
+        
+        <article class="card" data-tags="doces sobremesa rapidas">
+          <img src="https://static.itdg.com.br/images/360-240/b2b92774c7fec4a05604e5573ef5a294/365326-original.jpg" alt="Bolo de cenoura com cobertura de chocolate" />
+          <div class="card__body">
+            <h3>Bolo de Cenoura com Chocolate</h3>
+            <ul class="ingredients">
+              <li>3 cenouras médias</li>
+              <li>3 ovos</li>
+              <li>2 xícaras de farinha</li>
+            </ul>
+            <p class="tip"><strong>Dica:</strong> Bata bem a cenoura para uma massa lisa.</p>
+            <button class="btn btn--ghost open-recipe" data-recipe="bolo-cenoura">Ver preparo</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="salgadas almoco">
+          <img src="https://static.itdg.com.br/images/640-440/108cb886572a98cb7d90372c5a799ff0/353778-original.jpg" alt="Macarrão ao molho branco" />
+          <div class="card__body">
+            <h3>Macarrão ao Molho Branco</h3>
+            <ul class="ingredients">
+              <li>Penne</li>
+              <li>Creme de leite</li>
+              <li>Queijo ralado</li>
+            </ul>
+            <p class="tip"><strong>Dica:</strong> Um toque de noz-moscada eleva o sabor!</p>
+            <button class="btn btn--ghost open-recipe" data-recipe="macarrao-branco">Ver preparo</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="salgadas cafe rapidas">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Torradas com abacate" />
+          <div class="card__body">
+            <h3>Toast de Abacate</h3>
+            <ul class="ingredients">
+              <li>Pão integral</li>
+              <li>Abacate maduro</li>
+              <li>Limão e pimenta</li>
+            </ul>
+            <p class="tip"><strong>Dica:</strong> Finalize com sementes para crocância.</p>
+            <button class="btn btn--ghost open-recipe" data-recipe="toast-abacate">Ver preparo</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="doces sobremesa">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Brownie de chocolate" />
+          <div class="card__body">
+            <h3>Brownie Clássico</h3>
+            <ul class="ingredients">
+              <li>Chocolate meio amargo</li>
+              <li>Manteiga</li>
+              <li>Açúcar e ovos</li>
+            </ul>
+            <p class="tip"><strong>Dica:</strong> Não asse demais para manter o miolo úmido.</p>
+            <button class="btn btn--ghost open-recipe" data-recipe="brownie">Ver preparo</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <section id="dicas" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <h2>Dicas para iniciantes</h2>
+          <p class="section__sub">Pequenos hábitos que melhoram qualquer preparo.</p>
+        </header>
+        <ul class="tips-list">
+          <li>Separe todos os ingredientes antes de começar (mise en place).</li>
+          <li>Prove e ajuste o tempero ao longo do preparo.</li>
+          <li>Use utensílios adequados para cada técnica.</li>
+          <li>Limpe enquanto cozinha para manter a organização.</li>
+        </ul>
+      </div>
+    </section>
+
+   
+    <section id="galeria" class="section container">
+      <header class="section__header">
+        <h2>Galeria de Sabores</h2>
+        <p class="section__sub">Clique para ampliar as imagens.</p>
+      </header>
+
+      <div class="gallery-grid" id="galeriaGrid">
+        <a href="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1400&q=80" class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=60" alt="Hambúrguer artesanal"/>
+        </a>
+        <a href="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1400&q=80" class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=60" alt="Prato com salada colorida"/>
+        </a>
+        <a href="https://images.unsplash.com/photo-1523986371872-9d3ba2e2a389?auto=format&fit=crop&w=1400&q=80" class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2a389?auto=format&fit=crop&w=600&q=60" alt="Mesa com ingredientes frescos"/>
+        </a>
+        <a href="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=80" class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=60" alt="Panquecas com frutas vermelhas"/>
+        </a>
+      </div>
+
+    
+      <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualização da imagem">
+        <button class="lightbox__close" aria-label="Fechar">×</button>
+        <img class="lightbox__img" alt="Imagem ampliada" />
+      </div>
+    </section>
+
+  
+    <section id="contato" class="section section--alt">
+      <div class="container contact">
+        <header class="section__header">
+          <h2>Receba novidades</h2>
+          <p class="section__sub">Inscreva-se para receber novas receitas e dicas.</p>
+        </header>
+
+        <form id="formNewsletter" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required minlength="2" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="voce@email.com" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Quero receber</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+   
+    <section id="sobre" class="section container">
+      <header class="section__header">
+        <h2>Sobre o site</h2>
+      </header>
+      <p>O <strong>Sabores em Dobro</strong> foi criado por <em>Giovanna</em> e <em>Guilherme</em> para compartilhar receitas de um jeito simples, bonito e fácil de usar. Aqui você encontra receitas por categorias (doces, salgadas, rápidas).</p>
+    <section id="comentarios" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <h2>Comentários (fictícios)</h2>
+          <p class="section__sub">Simulação de interação de visitantes.</p>
+        </header>
+
+        <form id="formComentario" class="comment-form" novalidate>
+          <div class="field">
+            <label for="nomeC">Nome</label>
+            <input id="nomeC" name="nome" type="text" placeholder="Seu nome" required minlength="2">
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="mensagemC">Mensagem</label>
+            <textarea id="mensagemC" name="mensagem" rows="3" placeholder="Deixe seu comentário" required minlength="5"></textarea>
+            <small class="error"></small>
+          </div>
+          <button class="btn btn--primary" type="submit">Publicar</button>
+        </form>
+
+        <ul id="listaComentarios" class="comments"></ul>
+      </div>
+    </section>
+
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 • Sabores em Dobro — Desenvolvido para o curso Técnico em Desenvolvimento de Sistemas</p>
+    
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
